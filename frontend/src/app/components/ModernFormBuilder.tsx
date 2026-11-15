@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import React, { useState } from 'react';
 import { FieldConfig, FieldTemplate } from '../types/form';
@@ -378,12 +379,17 @@ export function ModernFieldBuilder({
           )}
 
           {field.type === 'textarea' && (
-            <textarea
+            <DictationField
+              ariaLabel={field.label || 'Text'}
               value={value}
-              onChange={onChange}
+              onValueChange={(next) =>
+                onChange({
+                  target: { value: next },
+                  currentTarget: { value: next },
+                } as React.ChangeEvent<HTMLTextAreaElement>)
+              }
               rows={field.rows || 3}
               placeholder={field.placeholder || 'Text eingeben...'}
-              className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
             />
           )}
 

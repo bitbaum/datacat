@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
@@ -473,11 +474,12 @@ export default function DatabaseDetailPage() {
 
                 <div className="space-y-4">
                   <div>
-                    <textarea
+                    <DictationField
+                      ariaLabel="Ask about this data"
                       value={aiQuery}
-                      onChange={(e) => setAiQuery(e.target.value)}
+                      onValueChange={setAiQuery}
+                      onSubmit={handleAIAnalysis}
                       placeholder="Ask anything about this data... e.g., 'What are the main trends?', 'Show me insights about completion rates', 'Summarize the key patterns'"
-                      className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500"
                       rows={3}
                     />
                   </div>

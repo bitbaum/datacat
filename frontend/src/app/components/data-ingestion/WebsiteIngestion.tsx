@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import React, { useState } from 'react';
 
@@ -270,14 +271,11 @@ export default function WebsiteIngestion({
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Custom Extraction Prompt (Optional)
-                </label>
-                <textarea
+                <DictationField
+                  label="Custom Extraction Prompt (Optional)"
                   value={customPrompt}
-                  onChange={(e) => setCustomPrompt(e.target.value)}
+                  onValueChange={setCustomPrompt}
                   placeholder="Extract all product prices and compare them..."
-                  className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-sm"
                   rows={3}
                   disabled={isScraping}
                 />

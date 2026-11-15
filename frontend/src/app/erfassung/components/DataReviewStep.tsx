@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import { useState } from 'react';
 import { PencilIcon, CheckCircleIcon } from '@heroicons/react/24/outline';
@@ -119,11 +120,11 @@ export function DataReviewStep({ analysisResult, onReviewComplete }: DataReviewS
         {isEditing ? (
           <div className="space-y-2">
             {rows ? (
-              <textarea
-                value={formData[field as keyof typeof formData]}
-                onChange={(e) => handleFieldChange(field, e.target.value)}
+              <DictationField
+                ariaLabel={label}
+                value={String(formData[field as keyof typeof formData] ?? '')}
+                onValueChange={(next) => handleFieldChange(field, next)}
                 rows={rows}
-                className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
                 placeholder={placeholder}
               />
             ) : (

@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { formatFileSize } from '@/lib/format';
@@ -255,14 +256,11 @@ export default function ImageIngestion({
 
           {/* Custom Extraction Prompt */}
           <div className="mb-4">
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Custom Extraction Instructions (optional)
-            </label>
-            <textarea
+            <DictationField
+              label="Custom Extraction Instructions (optional)"
               value={customPrompt}
-              onChange={(e) => setCustomPrompt(e.target.value)}
+              onValueChange={setCustomPrompt}
               placeholder="E.g., Extract all product names and prices, or Find all dates mentioned..."
-              className="w-full p-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
               rows={2}
             />
           </div>

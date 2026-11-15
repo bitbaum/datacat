@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import React, { useState } from 'react';
 import { FieldConfig } from '../types/form';
@@ -147,30 +148,24 @@ export function FunctionalSidebar({
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  Beschreibung
-                </label>
-                <textarea
+                <DictationField
+                  label="Beschreibung"
                   value={formSettings.description}
-                  onChange={(e) =>
-                    onSettingsChange({ ...formSettings, description: e.target.value })
+                  onValueChange={(description) =>
+                    onSettingsChange({ ...formSettings, description })
                   }
                   rows={3}
-                  className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md text-sm focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-white resize-none"
                 />
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  Erfolgsmeldung
-                </label>
-                <input
-                  type="text"
+                <DictationField
+                  label="Erfolgsmeldung"
+                  multiline={false}
                   value={formSettings.successMessage}
-                  onChange={(e) =>
-                    onSettingsChange({ ...formSettings, successMessage: e.target.value })
+                  onValueChange={(successMessage) =>
+                    onSettingsChange({ ...formSettings, successMessage })
                   }
-                  className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md text-sm focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-white"
                 />
               </div>
             </div>
