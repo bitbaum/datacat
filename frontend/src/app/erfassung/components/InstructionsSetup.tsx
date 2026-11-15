@@ -1,4 +1,5 @@
 'use client';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 import { useState } from 'react';
 import {
@@ -275,16 +276,11 @@ export function InstructionsSetup({
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-              Beschreibung
-            </label>
-            <input
-              type="text"
+            <DictationField
+              label="Beschreibung"
+              multiline={false}
               value={instructions.description || ''}
-              onChange={(e) =>
-                setInstructions((prev) => ({ ...prev, description: e.target.value }))
-              }
-              className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
+              onValueChange={(description) => setInstructions((prev) => ({ ...prev, description }))}
               placeholder="Kurze Beschreibung des Anwendungsbereichs"
             />
           </div>
@@ -381,14 +377,11 @@ export function InstructionsSetup({
               </div>
 
               <div className="mt-3">
-                <label className="block text-xs font-medium text-gray-500 dark:text-gray-400 mb-1">
-                  Beschreibung für KI
-                </label>
-                <textarea
+                <DictationField
+                  label="Beschreibung für KI"
                   value={field.description || ''}
-                  onChange={(e) => updateFieldDefinition(field.id, { description: e.target.value })}
+                  onValueChange={(description) => updateFieldDefinition(field.id, { description })}
                   rows={2}
-                  className="w-full px-3 py-2 text-sm border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-gray-700 dark:text-white"
                   placeholder="Erklären Sie der KI, worauf sie bei diesem Feld achten soll..."
                 />
               </div>
@@ -478,13 +471,13 @@ export function InstructionsSetup({
           Detaillierte Anweisungen für die KI zur Datenextraktion
         </p>
 
-        <textarea
+        <DictationField
+          ariaLabel="KI-Anweisungen"
           value={instructions.extractionPrompt || ''}
-          onChange={(e) =>
-            setInstructions((prev) => ({ ...prev, extractionPrompt: e.target.value }))
+          onValueChange={(extractionPrompt) =>
+            setInstructions((prev) => ({ ...prev, extractionPrompt }))
           }
           rows={12}
-          className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:ring-2 focus:ring-indigo-500 focus:border-transparent dark:bg-gray-700 dark:text-white font-mono text-sm"
           placeholder="Beschreiben Sie der KI genau, wie sie die Daten aus den Bildern extrahieren soll..."
         />
       </div>

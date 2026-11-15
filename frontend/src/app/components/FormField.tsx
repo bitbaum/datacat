@@ -1,4 +1,5 @@
 import React from 'react';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 interface BaseFieldProps {
   id: string;
@@ -55,8 +56,34 @@ const getInputClasses = (hasError: boolean) => {
 
 export function FormField(props: FormFieldProps) {
   const { id, name, label, required, className = '', error, onBlur } = props;
-  const isFullWidth = props.type === 'textarea';
   const hasError = !!error;
+
+  // Prose gets chatkit's DictationField (microphone, label, error, a11y) so
+  // every textarea in every form speaks the same way. FormField keeps its
+  // event-shaped onChange, so callers stay unchanged.
+  if (props.type === 'textarea') {
+    return (
+      <div className={`md:col-span-2 ${className}`}>
+        <DictationField
+          id={id}
+          name={name}
+          label={label}
+          value={props.value}
+          onValueChange={(value) =>
+            props.onChange({
+              target: { name, value },
+              currentTarget: { name, value },
+            } as React.ChangeEvent<HTMLTextAreaElement>)
+          }
+          onBlur={onBlur}
+          placeholder={props.placeholder}
+          rows={props.rows || 3}
+          required={required}
+          error={error || undefined}
+        />
+      </div>
+    );
+  }
 
   const renderField = () => {
     switch (props.type) {
@@ -98,21 +125,6 @@ export function FormField(props: FormFieldProps) {
           </select>
         );
       }
-
-      case 'textarea':
-        return (
-          <textarea
-            id={id}
-            name={name}
-            value={props.value}
-            onChange={props.onChange}
-            onBlur={onBlur}
-            placeholder={props.placeholder}
-            rows={props.rows || 3}
-            required={required}
-            className={`${getInputClasses(hasError)} ${className}`}
-          />
-        );
 
       case 'checkbox':
         return (
@@ -240,7 +252,7 @@ export function FormField(props: FormFieldProps) {
   };
 
   return (
-    <div className={`${isFullWidth ? 'md:col-span-2' : ''} group`}>
+    <div className={`group`}>
       <label
         htmlFor={id}
         className={`${baseLabelClasses} group-focus-within:text-blue-600 dark:group-focus-within:text-blue-400 transition-colors duration-200`}

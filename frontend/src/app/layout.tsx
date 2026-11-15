@@ -4,6 +4,7 @@ import Script from 'next/script';
 // build time, which fails on the self-host build machine without Google access.
 import { GeistSans } from 'geist/font/sans';
 import { GeistMono } from 'geist/font/mono';
+import '@bitbaum/chatkit/styles.css';
 import './globals.css';
 import GlobalNavigation from './components/GlobalNavigation';
 import Providers from './providers';
