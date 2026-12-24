@@ -20,8 +20,8 @@ importers:
         specifier: ^0.38.0
         version: 0.38.0(0205cb98ad2c3c79be63c9ee4f3ae368)
       '@bitbaum/chatkit':
-        specifier: ^0.56.0
-        version: 0.56.0(react@19.1.0)
+        specifier: ^0.57.0
+        version: 0.57.0(react@19.1.0)
       '@bitbaum/mail-kit':
         specifier: ^0.4.1
         version: 0.4.1
@@ -272,8 +272,8 @@ packages:
       next:
         optional: true
 
-  '@bitbaum/chatkit@0.56.0':
-    resolution: {integrity: sha512-k+0uF6q6wbkr/mu6Lxb6xnS42F5QLxmAunhnYJDYOw2zDhpgXe1M4N137YrwDJlTvAzIwF/Ud7ZvYonZ1LShaw==}
+  '@bitbaum/chatkit@0.57.0':
+    resolution: {integrity: sha512-uEtANdHO3vk6wsCHdaLHJNLzAcHSeqK5EheXXrlbAJi7JITcXjKt4wOMs81/aLRw9HnXUX5toVY9LPQrKRJtag==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -4008,7 +4008,7 @@ snapshots:
       drizzle-orm: 0.45.4(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.8.2))(typescript@5.8.2))(@types/pg@8.23.1)(kysely@0.29.7)(pg@8.23.1)(prisma@6.19.3(typescript@5.8.2))
       next: 16.4.6(@playwright/test@1.57.0)(@types/node@20.19.4)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
 
-  '@bitbaum/chatkit@0.56.0(react@19.1.0)':
+  '@bitbaum/chatkit@0.57.0(react@19.1.0)':
     dependencies:
       '@bitbaum/threadkit': 0.1.3
       pdfjs-dist: 6.5.438
