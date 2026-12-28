@@ -329,8 +329,8 @@ export default function DataIngestionHub() {
           </div>
           <p className="mt-6 text-center text-gray-600 max-w-2xl mx-auto">
             Upload voice recordings, images, documents or video, or point DataCat at a web page or a
-            database. What you send is stored on DataCat's server and passed to a model provider to
-            be read: files and web pages to OpenAI, database analysis to Groq or OpenRouter.
+            database. What you send is stored on the DataCat server and passed to a model provider
+            to be read: files and web pages to OpenAI, database analysis to Groq or OpenRouter.
           </p>
         </div>
       </div>

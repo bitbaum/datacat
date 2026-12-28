@@ -16,7 +16,7 @@ import { authHeaders } from '../components/data-ingestion/shared';
  * It restates what backend/services/*IngestionService.js and aiAnalysisService.js do.
  */
 export const INGEST_DATA_NOTICE =
-  "What you send here is stored on DataCat's server and passed to a model provider to be read: images, documents, audio, video and web pages go to OpenAI, database analysis to Groq or OpenRouter. Send only what you may pass on.";
+  'What you send here is stored on the DataCat server and passed to a model provider to be read: images, documents, audio, video and web pages go to OpenAI, database analysis to Groq or OpenRouter. Send only what you may pass on.';
 
 export function IngestPage({
   icon,
