@@ -254,10 +254,10 @@ export default function DatabaseIngestion({
         >
           <option value="postgresql">PostgreSQL</option>
           <option value="mysql" disabled>
-            MySQL (Coming Soon)
+            MySQL (not built yet)
           </option>
           <option value="mssql" disabled>
-            SQL Server (Coming Soon)
+            SQL Server (not built yet)
           </option>
         </select>
       </div>

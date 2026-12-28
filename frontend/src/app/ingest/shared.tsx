@@ -11,6 +11,13 @@ import { authHeaders } from '../components/data-ingestion/shared';
  * the detail panel with its close button, and the fetch that fills the list.
  */
 
+/**
+ * Shown on every /ingest/<kind> page, at the point of upload: where the data goes.
+ * It restates what backend/services/*IngestionService.js and aiAnalysisService.js do.
+ */
+export const INGEST_DATA_NOTICE =
+  'What you send here is stored on the DataCat server and passed to a model provider to be read: images, documents, audio, video and web pages go to OpenAI, database analysis to Groq or OpenRouter. Send only what you may pass on.';
+
 export function IngestPage({
   icon,
   title,
@@ -47,6 +54,7 @@ export function IngestPage({
                   {title}
                 </h1>
                 <p className="mt-1 text-gray-500">{subtitle}</p>
+                <p className="mt-2 max-w-3xl text-sm text-gray-600">{INGEST_DATA_NOTICE}</p>
               </div>
             </div>
           </div>

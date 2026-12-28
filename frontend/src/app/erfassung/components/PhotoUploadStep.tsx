@@ -47,8 +47,8 @@ export function PhotoUploadStep({ onPhotosUploaded }: PhotoUploadStepProps) {
           Produktfotos hochladen
         </h2>
         <p className="text-gray-600 dark:text-gray-400">
-          Laden Sie 1-10 Fotos Ihres Produkts hoch. Verschiedene Winkel und Details helfen der KI
-          bei der Analyse.
+          Wählen Sie 1-10 Fotos Ihres Produkts aus. In dieser Demo bleiben die Fotos in Ihrem
+          Browser und werden nicht ausgewertet.
         </p>
       </div>
 

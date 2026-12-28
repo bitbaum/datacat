@@ -1,9 +1,11 @@
 # Vision – DataCat
 ---
 created_date: 2024-07-08
-last_modified_date: 2025-08-12
-last_modified_summary: "Updated to reflect DataCat rebranding and current production capabilities."
+last_modified_date: 2026-12-28
+last_modified_summary: "Marked as a vision: this document describes where DataCat is meant to go, not what it does today."
 ---
+
+> **This is a vision, not a description of the product.** The client examples below (healthcare, agriculture, robots and the rest) illustrate the idea; they are not things DataCat does today. What DataCat does today is in [README.md](README.md).
 
 ##  Project: DataCat – The Most Perfect Data Ingestion Platform
 

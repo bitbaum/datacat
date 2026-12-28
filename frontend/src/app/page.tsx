@@ -22,8 +22,8 @@ export default function Home() {
               <span className="text-indigo-600">Erfassung</span> leicht gemacht
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-4xl mx-auto leading-relaxed">
-              Erfassen Sie Daten auf zwei verschiedene Wege - strukturierte Formulare für Menschen,
-              KI-Analyse für Produkte.
+              Erfassen Sie Daten auf zwei Wegen - mit Formularen für Menschen und mit KI-Auswertung
+              für Bilder, Audio, Video und Webseiten.
               <span className="font-semibold text-indigo-600">
                 {' '}
                 Ein intelligentes System für alle Ihre Datenerfassungs-Bedürfnisse.
@@ -62,8 +62,8 @@ export default function Home() {
                   Formular-Erfassung
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400">
-                  Erstellen Sie intelligente Formulare für Umfragen, Bewerbungen, Feedback. KI
-                  analysiert die Antworten automatisch.
+                  Erstellen Sie Formulare für Umfragen, Bewerbungen, Feedback. Die Antworten sehen
+                  Sie als Tabelle und laden sie als CSV herunter.
                 </p>
               </div>
               <div className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700">
@@ -72,8 +72,8 @@ export default function Home() {
                   Produkt-Scan
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400">
-                  Fotografieren Sie Produkte - KI extrahiert alle relevanten Daten und erstellt
-                  strukturierte Produktkataloge.
+                  Demo: vom Produktfoto zur Exportdatei, mit Beispieldaten. Ihre Fotos werden dabei
+                  noch nicht ausgewertet.
                 </p>
               </div>
               <div className="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700">
@@ -82,8 +82,8 @@ export default function Home() {
                   Data Ingestion
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400">
-                  Erfassen Sie Daten aus jeder Quelle - Audio, Video, Bilder, Websites. KI
-                  analysiert und strukturiert automatisch.
+                  Erfassen Sie Daten aus Audio, Video, Bildern und Websites. KI analysiert und
+                  strukturiert automatisch.
                 </p>
               </div>
             </div>
@@ -99,8 +99,8 @@ export default function Home() {
               Zwei Wege der Datenerfassung, ein System
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              Wählen Sie den passenden Weg für Ihre Bedürfnisse - strukturierte Formulare oder
-              KI-gestützter Produktscan.
+              Wählen Sie den passenden Weg für Ihre Bedürfnisse - strukturierte Formulare oder den
+              Produkt-Scan, heute als Demo.
             </p>
           </div>
 
@@ -115,20 +115,21 @@ export default function Home() {
               </h3>
               <p className="text-gray-600 dark:text-gray-400 mb-6">
                 Erstellen Sie benutzerdefinierte Formulare für Umfragen, Anmeldungen, Bewerbungen.
-                KI analysiert die Antworten und strukturiert sie für Datenbanken und Berichte.
+                Die Antworten werden pro Formular gespeichert, lassen sich filtern und als CSV
+                herunterladen.
               </p>
               <div className="space-y-3">
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  KI-gestützte Sentiment-Analyse
+                  Drag-and-Drop-Builder mit mehreren Schritten
                 </div>
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  Automatische Kategorisierung und Trend-Erkennung
+                  Formularfelder aus einem Foto oder PDF erzeugen (KI)
                 </div>
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  Export für LLM-Analyse und Datenbanken
+                  Antworten filtern und als CSV herunterladen
                 </div>
               </div>
               <div className="mt-6">
@@ -150,21 +151,21 @@ export default function Home() {
                 Produkt-Scan
               </h3>
               <p className="text-gray-600 dark:text-gray-400 mb-6">
-                Fotografieren Sie Produkte - KI erkennt automatisch Artikelnummern, Beschreibungen,
-                Maße und Kategorien. Perfekt für E-Commerce und Inventar-Management.
+                Eine Demo des Ablaufs: Fotos wählen, Daten prüfen, Datei exportieren. Die Analyse
+                zeigt heute Beispieldaten; Ihre Fotos verlassen den Browser nicht.
               </p>
               <div className="space-y-3">
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  OCR und Objekterkennung mit Computer Vision
+                  Analyse mit Beispieldaten (Demo)
                 </div>
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  Automatische Webshop-Integration (Medusa JS, Shopware)
+                  Export als CSV-, JSON- oder XML-Datei
                 </div>
                 <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                   <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2 flex-shrink-0" />
-                  Inventarverwaltung und Export-Automatisierung
+                  Daten vor dem Export prüfen und korrigieren
                 </div>
               </div>
               <div className="mt-6">
@@ -186,8 +187,8 @@ export default function Home() {
                 Ein System, unendliche Möglichkeiten
               </h3>
               <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-                Alle erfassten Daten fließen in eine zentrale Datenbank. Exportieren Sie für
-                LLM-Abfragen, Business Intelligence oder Integration in bestehende Systeme.
+                Formularantworten und ausgewertete Quellen werden in einer Datenbank gespeichert.
+                Formularantworten laden Sie als CSV herunter.
               </p>
             </div>
           </div>
@@ -199,8 +200,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-bold text-white mb-6">Bereit für intelligente Erfassung?</h2>
           <p className="text-xl text-indigo-100 mb-8">
-            Beginnen Sie heute mit der automatisierten Erfassung von Menschen und Produkten. Ein
-            System, das mit Ihrem Unternehmen wächst.
+            Beginnen Sie mit einem Formular, oder probieren Sie den Produkt-Scan als Demo aus.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -216,7 +216,7 @@ export default function Home() {
               className="inline-flex items-center justify-center rounded-xl bg-white/10 border border-white/20 px-8 py-4 text-lg font-semibold text-white shadow-lg hover:bg-white/20 transition-colors"
             >
               <CameraIcon className="mr-2 h-5 w-5" />
-              Produkt-Scan testen
+              Produkt-Scan-Demo testen
             </Link>
           </div>
         </div>

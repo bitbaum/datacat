@@ -152,7 +152,7 @@ export default function DataIngestionHub() {
             <div>
               <h1 className="text-3xl font-bold text-gray-900">Data Ingestion</h1>
               <p className="mt-1 text-gray-500">
-                Capture data from any source - voice, images, video, websites, databases, and more
+                Capture data from voice, images, video, websites and databases
               </p>
             </div>
             <Link
@@ -189,7 +189,7 @@ export default function DataIngestionHub() {
               {/* Status Badge */}
               {source.status === 'coming_soon' && (
                 <span className="absolute top-3 right-3 px-2 py-1 text-xs font-medium bg-amber-100 text-amber-700 rounded-full">
-                  Coming Soon
+                  Not built yet
                 </span>
               )}
               {source.status === 'available' && (
@@ -328,9 +328,9 @@ export default function DataIngestionHub() {
             </div>
           </div>
           <p className="mt-6 text-center text-gray-600 max-w-2xl mx-auto">
-            DataCat transforms any data source into structured, actionable intelligence. Upload
-            voice recordings, images, documents, or connect to external systems - our AI analyzes
-            and extracts meaningful insights automatically.
+            Upload voice recordings, images, documents or video, or point DataCat at a web page or a
+            database. What you send is stored on the DataCat server and passed to a model provider
+            to be read: files and web pages to OpenAI, database analysis to Groq or OpenRouter.
           </p>
         </div>
       </div>

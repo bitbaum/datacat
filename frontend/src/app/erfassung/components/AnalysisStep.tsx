@@ -139,11 +139,11 @@ export function AnalysisStep({ photos, onAnalysisComplete }: AnalysisStepProps) 
     <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-8">
       <div className="text-center mb-8">
         <CpuChipIcon className="h-12 w-12 text-indigo-600 dark:text-indigo-400 mx-auto mb-4" />
-        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">KI-Analyse läuft</h2>
+        <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Analyse (Demo)</h2>
         <p className="text-gray-600 dark:text-gray-400">
           {isAnalyzing
-            ? `Analysiere ${photos.length} Foto${photos.length !== 1 ? 's' : ''} mit modernsten AI-Modellen...`
-            : 'Analyse abgeschlossen! Überprüfen Sie die Ergebnisse unten.'}
+            ? `Demo: bereite ein Beispielergebnis für ${photos.length} Foto${photos.length !== 1 ? 's' : ''} vor...`
+            : 'Beispielergebnis unten. Ihre Fotos wurden nicht ausgewertet.'}
         </p>
       </div>
 
@@ -195,11 +195,12 @@ export function AnalysisStep({ photos, onAnalysisComplete }: AnalysisStepProps) 
             <div className="flex items-center mb-4">
               <CheckCircleIcon className="h-6 w-6 text-green-600 dark:text-green-400 mr-2" />
               <h3 className="text-lg font-semibold text-green-900 dark:text-green-100">
-                Analyse erfolgreich abgeschlossen
+                Beispielergebnis
               </h3>
             </div>
             <p className="text-green-800 dark:text-green-200">
-              Die KI hat Ihr Produkt erfolgreich analysiert und strukturierte Daten extrahiert.
+              Das ist ein Beispielprodukt, nicht Ihr Foto: Die Analyse ist in dieser Demo noch nicht
+              angeschlossen. Im nächsten Schritt können Sie jedes Feld überschreiben.
             </p>
           </div>
 
