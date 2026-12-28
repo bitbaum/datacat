@@ -18,13 +18,6 @@ const exportFormats = [
     recommended: true,
   },
   {
-    id: 'xlsx',
-    name: 'Excel (XLSX)',
-    description: 'Microsoft Excel Arbeitsmappe',
-    icon: '📊',
-    recommended: false,
-  },
-  {
     id: 'json',
     name: 'JSON',
     description: 'JavaScript Object Notation',
@@ -38,27 +31,6 @@ const exportFormats = [
     icon: '📋',
     recommended: false,
   },
-  {
-    id: 'medusa_json',
-    name: 'Medusa JS',
-    description: 'Medusa E-Commerce Format',
-    icon: '🛒',
-    recommended: false,
-  },
-  {
-    id: 'shopify_product_json',
-    name: 'Shopify Produkt (JSON)',
-    description: 'Importierbares Shopify JSON',
-    icon: '🛍️',
-    recommended: false,
-  },
-  {
-    id: 'shopware_product_json',
-    name: 'Shopware Produkt (JSON)',
-    description: 'Shopware 6 kompatibles JSON',
-    icon: '🧱',
-    recommended: false,
-  },
 ];
 
 export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
@@ -70,7 +42,7 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
   const handleExport = async () => {
     setIsExporting(true);
 
-    // Simulate export process
+    // A short pause only: nothing is sent anywhere. The file is built in the browser on download.
     await new Promise((resolve) => setTimeout(resolve, 2000));
 
     const selectedFormatData = exportFormats.filter((f) => selectedFormats.includes(f.id));
@@ -136,19 +108,14 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
 
   const exportFileExtensions: Record<string, string> = {
     csv_kivitendo: 'csv',
-    xlsx: 'xlsx',
     json: 'json',
     xml: 'xml',
-    shopify_product_json: 'json',
-    shopware_product_json: 'json',
   };
 
   const exportMimeTypes: Record<string, string> = {
     csv_kivitendo: 'text/csv',
     json: 'application/json',
     xml: 'application/xml',
-    shopify_product_json: 'application/json',
-    shopware_product_json: 'application/json',
   };
 
   const handleDownload = () => {
@@ -179,7 +146,8 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
         <DocumentArrowDownIcon className="h-12 w-12 text-indigo-600 dark:text-indigo-400 mx-auto mb-4" />
         <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">Daten exportieren</h2>
         <p className="text-gray-600 dark:text-gray-400">
-          Wählen Sie das gewünschte Exportformat für Ihre Produktdaten.
+          Wählen Sie das Dateiformat für Ihre Produktdaten. Es wird eine Datei erzeugt, nichts wird
+          an einen Shop übertragen.
         </p>
       </div>
 
@@ -259,10 +227,10 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
               {isExporting ? (
                 <div className="flex items-center space-x-2">
                   <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                  <span>Exportiere...</span>
+                  <span>Bereite Datei vor...</span>
                 </div>
               ) : (
-                `Export starten`
+                `Datei erstellen`
               )}
             </button>
           </div>
@@ -273,10 +241,12 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
           <div className="bg-green-50 dark:bg-green-900/20 rounded-lg p-8 mb-8">
             <CheckCircleIcon className="h-16 w-16 text-green-600 dark:text-green-400 mx-auto mb-4" />
             <h3 className="text-xl font-semibold text-green-900 dark:text-green-100 mb-2">
-              Export erfolgreich abgeschlossen!
+              Datei bereit
             </h3>
             <p className="text-green-800 dark:text-green-200">
-              Ihre Produktdaten wurden erfolgreich im {exportResult?.format} Format exportiert.
+              Ihre Produktdaten liegen im Format {exportResult?.format} bereit. Heruntergeladen wird
+              das zuerst gewählte Format; an einen Shop oder ein anderes System wurde nichts
+              übertragen.
             </p>
           </div>
 
@@ -288,14 +258,14 @@ export function ExportStep({ productData, onExportComplete }: ExportStepProps) {
                   {exportResult?.recordCount}
                 </div>
                 <div className="text-sm text-gray-500 dark:text-gray-400">
-                  Datensätze exportiert
+                  Datensatz in der Datei
                 </div>
               </div>
               <div>
                 <div className="text-2xl font-bold text-gray-900 dark:text-white">
                   {exportResult?.format}
                 </div>
-                <div className="text-sm text-gray-500 dark:text-gray-400">Exportformat</div>
+                <div className="text-sm text-gray-500 dark:text-gray-400">Dateiformat</div>
               </div>
               <div>
                 <div className="text-2xl font-bold text-gray-900 dark:text-white">✅</div>

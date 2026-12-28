@@ -314,7 +314,9 @@ export function UnifiedFormCreationHub({
           <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors duration-300">
             Datei hochladen
           </h3>
-          <p className="text-gray-600 dark:text-gray-400 mb-4 text-sm">Bild oder PDF analysieren</p>
+          <p className="text-gray-600 dark:text-gray-400 mb-4 text-sm">
+            Bild oder PDF analysieren. Die Datei wird dazu an OpenAI gesendet.
+          </p>
           <div className="space-y-2">
             <label className="block">
               <input

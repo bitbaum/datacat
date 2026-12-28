@@ -17,9 +17,9 @@ export default function ErfassungPage() {
           </div>
           <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Produkt-Scan</h1>
           <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-8">
-            Transformieren Sie Produktfotos in strukturierte Produktkataloge mit KI-gestützter
-            Analyse. Automatisieren Sie den kompletten Workflow von der Fotografie bis zur
-            E-Commerce-Integration.
+            Eine Demo: der Ablauf vom Produktfoto zur Exportdatei. Die Analyse zeigt heute
+            Beispieldaten und wertet Ihre Fotos noch nicht aus; die Fotos verlassen Ihren Browser
+            nicht.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -27,7 +27,7 @@ export default function ErfassungPage() {
               className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition-colors"
             >
               <CameraIcon className="h-5 w-5 mr-2" />
-              Produkt scannen
+              Demo starten
             </Link>
             <Link
               href={ROUTES.erfassungTable}
@@ -49,8 +49,7 @@ export default function ErfassungPage() {
               Foto-Erfassung
             </h3>
             <p className="text-gray-600 dark:text-gray-400">
-              Laden Sie 1-10 Produktfotos hoch. Verschiedene Winkel und Details helfen der KI bei
-              der präzisen Analyse.
+              Wählen Sie 1-10 Produktfotos aus. In der Demo bleiben sie in Ihrem Browser.
             </p>
           </div>
 
@@ -70,10 +69,12 @@ export default function ErfassungPage() {
                 />
               </svg>
             </div>
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">KI-Analyse</h3>
+            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
+              Analyse (Demo)
+            </h3>
             <p className="text-gray-600 dark:text-gray-400">
-              Automatische Texterkennung, Kategorisierung und Datenextraktion mit modernsten
-              AI-Modellen und Konfidenzwerten.
+              In der Demo ein Beispielergebnis mit Konfidenzwerten und Quellen pro Feld - noch keine
+              Auswertung Ihrer Fotos.
             </p>
           </div>
 
@@ -97,8 +98,7 @@ export default function ErfassungPage() {
               Strukturierte Tabellen
             </h3>
             <p className="text-gray-600 dark:text-gray-400">
-              21 standardisierte Datenfelder für ERP-Kompatibilität mit erweiterten Export- und
-              Bearbeitungsfunktionen.
+              17 Datenfelder pro Produkt, die Sie vor dem Export prüfen und bearbeiten.
             </p>
           </div>
 
@@ -119,36 +119,11 @@ export default function ErfassungPage() {
               </svg>
             </div>
             <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-              Multi-Format Export
+              Export als Datei
             </h3>
             <p className="text-gray-600 dark:text-gray-400">
-              CSV, XLSX, JSON, XML und TSV Export für nahtlose Integration in ERP-Systeme und
-              E-Commerce-Plattformen.
-            </p>
-          </div>
-
-          <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6">
-            <div className="flex items-center justify-center w-12 h-12 bg-indigo-100 dark:bg-indigo-900/30 rounded-lg mb-4">
-              <svg
-                className="h-6 w-6 text-indigo-600 dark:text-indigo-400"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"
-                />
-              </svg>
-            </div>
-            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-              E-Commerce Integration
-            </h3>
-            <p className="text-gray-600 dark:text-gray-400">
-              Direkte Integration mit Medusa JS, Shopware und anderen Plattformen für automatisierte
-              Shop-Veröffentlichung.
+              Download als CSV (Kivitendo-Spalten), JSON oder XML. An einen Shop wird nichts
+              übertragen.
             </p>
           </div>
 
@@ -169,11 +144,10 @@ export default function ErfassungPage() {
               </svg>
             </div>
             <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-              Inventar-Management
+              Datentabelle
             </h3>
             <p className="text-gray-600 dark:text-gray-400">
-              Zentrale Verwaltung aller erfassten Produkte mit Suchfunktion, Status-Tracking und
-              Bulk-Operationen.
+              Eine Tabelle mit Beispielprodukten, mit Suche und Mehrfachauswahl.
             </p>
           </div>
         </div>
@@ -186,10 +160,10 @@ export default function ErfassungPage() {
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
             {[
               { step: 1, title: 'Fotos hochladen', description: 'Mehrere Produktfotos aufnehmen' },
-              { step: 2, title: 'KI-Analyse', description: 'Automatische Datenextraktion' },
+              { step: 2, title: 'Analyse', description: 'Beispielergebnis (Demo)' },
               { step: 3, title: 'Daten prüfen', description: 'Überprüfung und Korrektur' },
-              { step: 4, title: 'Export', description: 'Multi-Format Datenexport' },
-              { step: 5, title: 'Tabellen-Übersicht', description: 'Inventar-Management' },
+              { step: 4, title: 'Export', description: 'CSV, JSON oder XML' },
+              { step: 5, title: 'Tabellen-Übersicht', description: 'Zusammenfassung des Produkts' },
             ].map((item, index) => (
               <div key={item.step} className="text-center">
                 <div className="flex items-center justify-center w-10 h-10 bg-indigo-600 text-white rounded-full mx-auto mb-3 text-sm font-semibold">
@@ -213,15 +187,15 @@ export default function ErfassungPage() {
             Bereit zum Starten?
           </h2>
           <p className="text-gray-600 dark:text-gray-400 mb-6">
-            Beginnen Sie mit der Erfassung Ihres ersten Produkts und erleben Sie die Kraft der
-            KI-gestützten Katalogisierung.
+            Gehen Sie den Ablauf einmal mit eigenen Fotos durch. Das Ergebnis der Analyse ist ein
+            Beispiel.
           </p>
           <Link
             href={ROUTES.erfassungNew}
             className="inline-flex items-center px-8 py-3 border border-transparent text-lg font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition-colors"
           >
             <CameraIcon className="h-6 w-6 mr-3" />
-            Erstes Produkt scannen
+            Demo starten
             <ArrowRightIcon className="h-5 w-5 ml-2" />
           </Link>
         </div>

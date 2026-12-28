@@ -34,7 +34,7 @@ The pipeline is domain-agnostic by design. Each stage is independently replaceab
 
 **1. Data Ingestion** — Custom forms, multi-modal capture (photos, documents, audio), external APIs, and purpose-built interfaces. The system doesn't care where data comes from; it normalizes everything into a unified schema.
 
-**2. AI Analysis** — Domain-specific engines with multi-modal processing. GPT-4 Vision handles primary analysis, Google Vision API and AWS Textract serve as fallbacks, Tesseract.js provides offline OCR. Every provider can fail; the system chains them with automatic failover.
+**2. AI Analysis** — Images, documents, video frames and web pages are read by OpenAI vision and chat models; audio is transcribed by Whisper at OpenAI. Text analysis runs down a fallback chain, Groq then OpenRouter, through `@bitbaum/ai-kit`. The vision and audio paths have no fallback provider.
 
 **3. Action Delivery** — Humans get dashboards and reports. Machines get direct commands. The same analysis pipeline feeds both without translation layers.
 
@@ -46,9 +46,7 @@ A template library provides starting points. Schema versioning (`FormVersions` t
 
 ### Multi-Modal Ingestion (Erfassung)
 
-A hybrid service abstraction manages provider failover transparently. Each analyzed field carries a confidence score: title, manufacturer, dimensions, weight, categories, OCR text.
-
-Bull queues handle async processing backed by Redis. WebSocket connections push real-time updates when analysis completes. A 24-hour TTL cache prevents redundant processing of identical photos.
+The `/erfassung` product scan is a demo today: it walks through choosing photos, reviewing the fields and downloading a CSV, JSON or XML file, with sample results. It does not analyse the photos and sends nothing to a shop. Real ingestion of images, audio, video, web pages and databases lives under `/ingest`.
 
 ### White-Label System
 
@@ -90,7 +88,7 @@ Bull job queues manage async processing. Socket.io handles real-time updates. Re
 | State | Zustand, @dnd-kit (drag-and-drop) |
 | Backend | Express.js 5.1, tRPC 11.4 |
 | Database | PostgreSQL 14+ (Prisma 6), Redis |
-| AI | OpenAI GPT-4 Vision, Google Vision API, Tesseract.js |
+| AI | OpenAI (vision, Whisper); Groq and OpenRouter for text via `@bitbaum/ai-kit` |
 | Jobs | Bull 4.16 (Redis-backed queues) |
 | Real-time | Socket.io 4.8 |
 | Testing | Vitest (unit), Playwright (E2E) |

@@ -30,21 +30,21 @@ export function TableOverviewStep({ product, onBackToWorkflow }: TableOverviewSt
             <div className="text-2xl font-bold text-green-600 dark:text-green-400">
               {product.photos.length}
             </div>
-            <div className="text-sm text-green-800 dark:text-green-200">Fotos analysiert</div>
+            <div className="text-sm text-green-800 dark:text-green-200">Fotos gewählt</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-green-600 dark:text-green-400">21</div>
-            <div className="text-sm text-green-800 dark:text-green-200">Datenfelder erfasst</div>
+            <div className="text-2xl font-bold text-green-600 dark:text-green-400">17</div>
+            <div className="text-sm text-green-800 dark:text-green-200">Datenfelder</div>
           </div>
           <div>
             <div className="text-2xl font-bold text-green-600 dark:text-green-400">
               {product.exportData?.format}
             </div>
-            <div className="text-sm text-green-800 dark:text-green-200">Export erstellt</div>
+            <div className="text-sm text-green-800 dark:text-green-200">Datei erstellt</div>
           </div>
           <div>
             <div className="text-2xl font-bold text-green-600 dark:text-green-400">✅</div>
-            <div className="text-sm text-green-800 dark:text-green-200">Bereit für E-Commerce</div>
+            <div className="text-sm text-green-800 dark:text-green-200">Demo abgeschlossen</div>
           </div>
         </div>
       </div>
@@ -105,20 +105,20 @@ export function TableOverviewStep({ product, onBackToWorkflow }: TableOverviewSt
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-blue-800 dark:text-blue-200">
           <div>
-            <p className="font-medium mb-1">📊 Datenverwaltung</p>
-            <p>Verwalten Sie alle erfassten Produkte in der Tabellen-Übersicht</p>
+            <p className="font-medium mb-1">📊 Datentabelle</p>
+            <p>Die Tabellen-Übersicht zeigt Beispielprodukte</p>
           </div>
           <div>
-            <p className="font-medium mb-1">🛒 E-Commerce Integration</p>
-            <p>Veröffentlichen Sie Produkte direkt in Ihrem Online-Shop</p>
+            <p className="font-medium mb-1">🛒 Shop</p>
+            <p>Die heruntergeladene Datei importieren Sie selbst in Ihren Shop</p>
           </div>
           <div>
-            <p className="font-medium mb-1">📤 Weitere Exports</p>
-            <p>Exportieren Sie Daten in verschiedenen Formaten für ERP-Systeme</p>
+            <p className="font-medium mb-1">📤 Dateiformate</p>
+            <p>CSV, JSON oder XML</p>
           </div>
           <div>
-            <p className="font-medium mb-1">🔄 Bulk-Verarbeitung</p>
-            <p>Bearbeiten Sie mehrere Produkte gleichzeitig</p>
+            <p className="font-medium mb-1">🔄 Nächstes Produkt</p>
+            <p>Starten Sie den Ablauf erneut für ein weiteres Produkt</p>
           </div>
         </div>
       </div>

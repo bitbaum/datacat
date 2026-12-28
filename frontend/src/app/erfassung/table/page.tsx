@@ -158,7 +158,7 @@ export default function TablePage() {
                   Produktdaten-Tabelle
                 </h1>
                 <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-                  Verwalten Sie alle erfassten Produkte in strukturierten Datentabellen
+                  Demo: Beispielprodukte in einer Datentabelle
                 </p>
               </div>
             </div>
@@ -387,14 +387,6 @@ export default function TablePage() {
               <div>
                 Zeige {filteredProducts.length} von {products.length} Produkten
                 {selectedProducts.length > 0 && ` • ${selectedProducts.length} ausgewählt`}
-              </div>
-              <div className="flex gap-4">
-                <button className="text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 transition-colors">
-                  Alle exportieren
-                </button>
-                <button className="text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 transition-colors">
-                  E-Commerce sync
-                </button>
               </div>
             </div>
           </div>

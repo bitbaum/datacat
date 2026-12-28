@@ -39,8 +39,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               Erstellen Sie intelligente Formulare, die mehr als nur Daten sammeln.
               <span className="font-semibold text-indigo-600">
                 {' '}
-                Jede Antwort wird automatisch strukturiert, kategorisiert und für KI-Analyse
-                vorbereitet.
+                Jede Antwort wird strukturiert gespeichert und lässt sich als CSV herunterladen.
               </span>
             </p>
 
@@ -90,15 +89,15 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                 <div className="space-y-2">
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Automatische Sentiment-Analyse der Antworten
+                    Mehrstufige Formulare mit Drag-and-Drop
                   </div>
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Intelligente Kategorisierung und Trend-Erkennung
+                    Öffentlicher Link zum Ausfüllen
                   </div>
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Bereit für LLM-Analyse und Business Intelligence
+                    Antworten als Tabelle, mit Suche und Zeitraum-Filter
                   </div>
                 </div>
               </div>
@@ -106,24 +105,24 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               <div className="bg-purple-50 dark:bg-purple-900/20 rounded-lg p-6">
                 <CpuChipIcon className="h-8 w-8 text-purple-600 dark:text-purple-400 mb-4" />
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3">
-                  KI-gestützte Analyse
+                  KI beim Erstellen
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400 mb-4">
-                  Jede Antwort wird automatisch verarbeitet und für fortschrittliche Analysen
-                  vorbereitet.
+                  Laden Sie ein Bild oder PDF eines bestehenden Formulars hoch - die KI schlägt
+                  daraus die Felder vor.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Automatische Datentyp-Erkennung
+                    Felder aus Bild oder PDF erkennen
                   </div>
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Sentiment und Stimmungsanalyse
+                    Vorlagen als Ausgangspunkt
                   </div>
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400">
                     <CheckCircleIcon className="h-4 w-4 text-green-500 mr-2" />
-                    Pattern-Erkennung und Trend-Analyse
+                    Vorgeschlagene Felder frei bearbeiten
                   </div>
                 </div>
               </div>
@@ -135,8 +134,8 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                 Strukturierte Daten für die Zukunft
               </h3>
               <p className="text-gray-600 dark:text-gray-400 text-center mb-6">
-                Ihre Daten werden in einem standardisierten Format gespeichert, das für alle
-                modernen Analysetools bereit ist.
+                Ihre Daten werden strukturiert gespeichert. Als CSV-Datei nehmen Sie sie in diese
+                Werkzeuge mit:
               </p>
               <div className="grid grid-cols-2 gap-4 text-sm">
                 <div className="text-center">
@@ -171,8 +170,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               Der komplette Workflow
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              Von der Formular-Erstellung bis zur intelligenten Datenanalyse - alles in einem
-              System.
+              Von der Formular-Erstellung bis zum Export der Antworten - alles in einem System.
             </p>
           </div>
 
@@ -188,7 +186,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               {
                 step: 2,
                 title: 'Teilen & Sammeln',
-                description: 'Verteilen Sie Ihr Formular über Link, E-Mail oder Einbettung',
+                description: 'Teilen Sie Ihr Formular über einen öffentlichen Link',
                 icon: '📤',
                 color: 'blue',
               },
@@ -202,8 +200,8 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               },
               {
                 step: 4,
-                title: 'KI-Analyse & Export',
-                description: 'Automatische Analyse und Export für BI, LLM oder bestehende Systeme',
+                title: 'Auswerten & Export',
+                description: 'Antworten durchsuchen, filtern und als CSV herunterladen',
                 icon: '🤖',
                 color: 'purple',
               },
@@ -263,8 +261,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                 Was passiert mit Ihren Daten?
               </h3>
               <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-                Jede Antwort wird automatisch in strukturierte Daten umgewandelt und für moderne
-                Analysen vorbereitet.
+                Jede Antwort wird mit ihren Feldern in der Datenbank gespeichert.
               </p>
             </div>
 
@@ -277,8 +274,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                   Strukturierte Speicherung
                 </h4>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">
-                  Alle Antworten werden in einer standardisierten Datenbank gespeichert, bereit für
-                  Export und Integration.
+                  Alle Antworten werden in einer Datenbank gespeichert, bereit für den Export.
                 </p>
               </div>
 
@@ -290,8 +286,8 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                   KI-Analyse
                 </h4>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">
-                  Automatische Sentiment-Analyse, Kategorisierung und Pattern-Erkennung für tiefere
-                  Insights.
+                  Durchsuchen Sie die Antworten eines Formulars und grenzen Sie sie nach Zeitraum
+                  ein.
                 </p>
               </div>
 
@@ -300,10 +296,10 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
                   <ChartBarIcon className="h-8 w-8 text-purple-600 dark:text-purple-400" />
                 </div>
                 <h4 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                  Multi-Format Export
+                  CSV-Export
                 </h4>
                 <p className="text-gray-600 dark:text-gray-400 text-sm">
-                  Exportieren Sie Daten in CSV, JSON, Excel oder direkt in Ihre bestehenden Systeme.
+                  Laden Sie die Antworten eines Formulars als CSV-Datei herunter.
                 </p>
               </div>
             </div>
@@ -336,35 +332,32 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
               {
                 title: 'Bewerbungsprozesse',
                 description:
-                  'Digitalisieren Sie Bewerbungsformulare mit automatischer Qualifikations-Analyse.',
+                  'Digitalisieren Sie Bewerbungsformulare und sammeln Sie alle Bewerbungen in einer Tabelle.',
                 icon: '👥',
                 examples: ['Stellenbewerbungen', 'Talent-Pools', 'Mitarbeiter-Feedback'],
               },
               {
                 title: 'Marktforschung',
                 description:
-                  'Führen Sie strukturierte Umfragen durch mit automatischer Trend-Erkennung.',
+                  'Führen Sie strukturierte Umfragen durch und werten Sie die Antworten als CSV aus.',
                 icon: '📊',
                 examples: ['Marktanalysen', 'Konsumenten-Studien', 'Trend-Monitoring'],
               },
               {
                 title: 'Medizin & Gesundheit',
-                description:
-                  'Patientenaufnahme und Symptom-Erfassung mit KI-gestützter Vor-Diagnose.',
+                description: 'Aufnahmebogen und Symptom-Erfassung als strukturiertes Formular.',
                 icon: '🏥',
                 examples: ['Patienten-Intake', 'Symptom-Tracking', 'Behandlungs-Evaluation'],
               },
               {
                 title: 'Bildung & Training',
-                description:
-                  'Kurs-Evaluationen und Lernfortschritt-Tracking mit automatischer Analyse.',
+                description: 'Kurs-Evaluationen und Lernfortschritt als strukturierte Formulare.',
                 icon: '🎓',
                 examples: ['Kurs-Bewertung', 'Lernfortschritt', 'Zertifizierungs-Tests'],
               },
               {
                 title: 'Event-Management',
-                description:
-                  'Teilnehmer-Registrierung und Event-Feedback mit automatischer Auswertung.',
+                description: 'Teilnehmer-Registrierung und Event-Feedback in einem Formular.',
                 icon: '🎉',
                 examples: ['Event-Anmeldung', 'Teilnehmer-Feedback', 'Follow-up-Umfragen'],
               },
@@ -398,8 +391,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
             Bereit für intelligente Datenerfassung?
           </h2>
           <p className="text-xl text-indigo-100 mb-8">
-            Beginnen Sie mit der Erstellung Ihres ersten intelligenten Formulars. Die KI-Analyse ist
-            bereits integriert.
+            Beginnen Sie mit der Erstellung Ihres ersten Formulars.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -420,7 +412,7 @@ export function FormCaptureLanding({ onStartBuilding }: FormCaptureLandingProps)
 
           <div className="mt-8 text-indigo-100 text-sm">
             <ClockIcon className="h-4 w-4 inline mr-1" />
-            Setup dauert nur 2 Minuten • KI-Analyse ist kostenlos • Export in alle Formate
+            Formular per Link teilen • Antworten als CSV herunterladen
           </div>
         </div>
       </div>

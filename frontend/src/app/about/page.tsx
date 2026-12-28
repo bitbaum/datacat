@@ -53,7 +53,7 @@ const AboutPage = () => {
             <div className="text-4xl text-gray-400">+</div>
             <div className="flex items-center space-x-3 text-gray-600 dark:text-gray-300">
               <CameraIcon className="h-8 w-8 text-green-600" />
-              <span className="text-lg font-medium">Sensoren</span>
+              <span className="text-lg font-medium">Dateien</span>
             </div>
             <div className="text-4xl text-gray-400">=</div>
             <div className="flex items-center space-x-3 text-gray-600 dark:text-gray-300">
@@ -92,7 +92,7 @@ const AboutPage = () => {
                 Zeitverschwendung
               </h3>
               <p className="text-gray-600 dark:text-gray-400 text-lg">
-                Millionen von Arbeitsstunden werden täglich mit manueller Dateneingabe verschwendet
+                Manuelle Dateneingabe kostet jeden Tag Arbeitszeit
               </p>
             </div>
 
@@ -157,7 +157,8 @@ const AboutPage = () => {
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed">
               Stellen Sie sich ein System vor, das wie ein menschliches Gehirn funktioniert – mit
               Augen und Ohren, die alles erfassen, und einem Gehirn, das alles versteht und
-              intelligent handelt.
+              intelligent handelt. Das ist das Ziel; die drei Abschnitte unten nennen, was heute
+              gebaut ist.
             </p>
             <div className="mt-8 max-w-3xl mx-auto text-left text-gray-700 dark:text-gray-300 space-y-2">
               <p className="font-semibold">AI‑getriebene FormSchemas</p>
@@ -210,15 +211,15 @@ const AboutPage = () => {
                         <ul className="space-y-3 text-gray-600 dark:text-gray-400">
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>Dynamische Felder, die sich an Antworten anpassen</span>
+                            <span>Drag-and-Drop-Builder, auch für mehrstufige Formulare</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>Automatische Validierung und Fehlerkorrektur</span>
+                            <span>Validierung der Eingaben pro Feld</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>Nahtlose Integration in bestehende Systeme</span>
+                            <span>Antworten als Tabelle und als CSV-Download</span>
                           </li>
                         </ul>
                       </div>
@@ -263,10 +264,10 @@ const AboutPage = () => {
                     </div>
                     <div>
                       <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                        Sensoren sind die Augen des Systems
+                        Dateien sind die Augen des Systems
                       </h3>
                       <p className="text-lg text-gray-600 dark:text-gray-400">
-                        Automatische Erfassung durch Kameras, IoT und digitale Eingänge
+                        Erfassung aus Bildern, Audio, Video und Webseiten
                       </p>
                     </div>
                   </div>
@@ -284,20 +285,20 @@ const AboutPage = () => {
                     <div className="grid md:grid-cols-2 gap-8">
                       <div>
                         <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-                          Sensor-Technologien
+                          Was gelesen wird
                         </h4>
                         <ul className="space-y-3 text-gray-600 dark:text-gray-400">
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>Computer Vision für Objekterkennung</span>
+                            <span>Text und Daten aus Bildern und Dokumenten</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>IoT-Sensoren für Umgebungsdaten</span>
+                            <span>Transkription von Audio- und Videoaufnahmen</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span>Audio-Verarbeitung für Spracheingabe</span>
+                            <span>Strukturierte Daten aus Webseiten</span>
                           </li>
                         </ul>
                       </div>
@@ -308,17 +309,17 @@ const AboutPage = () => {
                         <div className="space-y-3">
                           <div className="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg">
                             <span className="text-green-800 dark:text-green-300 font-medium">
-                              Produktdaten per Foto
+                              Bilder & Dokumente
                             </span>
                           </div>
                           <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
                             <span className="text-blue-800 dark:text-blue-300 font-medium">
-                              Umgebungssensoren
+                              Audio & Video
                             </span>
                           </div>
                           <div className="bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg">
                             <span className="text-orange-800 dark:text-orange-300 font-medium">
-                              Bewegung & Verhalten
+                              Webseiten
                             </span>
                           </div>
                         </div>
@@ -368,36 +369,36 @@ const AboutPage = () => {
                         <ul className="space-y-3 text-gray-600 dark:text-gray-400">
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-purple-500 mt-0.5 flex-shrink-0" />
-                            <span>Automatische Kategorisierung und Tagging</span>
+                            <span>Texterkennung und Datenextraktion</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-purple-500 mt-0.5 flex-shrink-0" />
-                            <span>Trend-Erkennung und Vorhersagen</span>
+                            <span>Transkription und Zusammenfassung</span>
                           </li>
                           <li className="flex items-start space-x-3">
                             <CheckCircleIcon className="h-5 w-5 text-purple-500 mt-0.5 flex-shrink-0" />
-                            <span>Automatisierte Entscheidungsvorschläge</span>
+                            <span>Analyse importierter Datenbanken</span>
                           </li>
                         </ul>
                       </div>
                       <div>
                         <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-                          Intelligente Ausgaben
+                          Was herauskommt
                         </h4>
                         <div className="space-y-3">
                           <div className="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg">
                             <span className="text-purple-800 dark:text-purple-300 font-medium">
-                              Dashboards & Reports
+                              Strukturierte Datensätze
                             </span>
                           </div>
                           <div className="bg-indigo-50 dark:bg-indigo-900/20 p-4 rounded-lg">
                             <span className="text-indigo-800 dark:text-indigo-300 font-medium">
-                              API-Integration
+                              Auswertung mit eigener Frage
                             </span>
                           </div>
                           <div className="bg-pink-50 dark:bg-pink-900/20 p-4 rounded-lg">
                             <span className="text-pink-800 dark:text-pink-300 font-medium">
-                              Automatisierte Aktionen
+                              CSV-Export der Formularantworten
                             </span>
                           </div>
                         </div>
@@ -433,8 +434,7 @@ const AboutPage = () => {
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Erfassen</h3>
                 <p className="text-gray-600 dark:text-gray-400 text-lg">
-                  Formulare und Sensoren sammeln Daten aus der realen Welt – automatisch und
-                  kontinuierlich
+                  Formulare und hochgeladene Dateien bringen Daten aus der realen Welt ins System
                 </p>
               </div>
 
@@ -455,8 +455,8 @@ const AboutPage = () => {
                 </div>
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Handeln</h3>
                 <p className="text-gray-600 dark:text-gray-400 text-lg">
-                  Intelligente Insights werden zu konkreten Aktionen und Entscheidungen für Ihr
-                  Business
+                  Die strukturierten Daten stehen für Ihre Entscheidungen bereit – als Tabelle und
+                  als Export
                 </p>
               </div>
             </div>
@@ -486,7 +486,7 @@ const AboutPage = () => {
               className="inline-flex items-center justify-center rounded-xl bg-transparent border-2 border-white px-8 py-4 text-lg font-semibold text-white hover:bg-white hover:text-blue-600 transition-all hover:scale-105"
             >
               <CameraIcon className="mr-3 h-6 w-6" />
-              Sensor-Erfassung entdecken
+              Produkt-Scan-Demo ansehen
             </Link>
           </div>
         </div>
