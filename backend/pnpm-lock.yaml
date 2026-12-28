@@ -21,8 +21,8 @@ importers:
   .:
     dependencies:
       '@bitbaum/accountkit':
-        specifier: ^0.47.0
-        version: 0.47.0(react@19.3.1)
+        specifier: ^0.48.0
+        version: 0.48.0(react@19.3.1)
       '@bitbaum/ai-kit':
         specifier: ^1.46.1
         version: 1.46.1(react@19.3.1)
@@ -108,8 +108,8 @@ importers:
 
 packages:
 
-  '@bitbaum/accountkit@0.47.0':
-    resolution: {integrity: sha512-AawG96ITj49Dc9tS1xj14p97dEN0t3zu1W0lciyqrziDW25oVG4RlClGSEQA6PbOpwQl51vkqM2ns/DJAwqIKw==}
+  '@bitbaum/accountkit@0.48.0':
+    resolution: {integrity: sha512-XwPGSr2UBjXt2oYny5B7iBmUj3v9tQ4OC8vkTxHxNAbZ7lNvOqLAMjA+GlkabNOVkJ9WKv/R308KtyiQ4xOOow==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -2160,7 +2160,7 @@ packages:
 
 snapshots:
 
-  '@bitbaum/accountkit@0.47.0(react@19.3.1)':
+  '@bitbaum/accountkit@0.48.0(react@19.3.1)':
     dependencies:
       '@noble/curves': 2.4.0
       '@scure/base': 2.4.0
